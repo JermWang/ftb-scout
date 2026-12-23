@@ -44,7 +44,7 @@
     const alignment=available.filter(r=>r.productionAbove>0&&r.allowanceAbove>0).sort((x,y)=>Math.min(y.productionAbove,y.allowanceAbove)-Math.min(x.productionAbove,x.allowanceAbove));
     const unknown=own.buckets.unknown,oppUnknown=against.buckets.unknown;
     return h('section',{className:'matchup-direction','data-production-team':a.team,'data-allowance-team':b.team},
-      h('h4',null,h('span',{style:{color:`color-mix(in srgb, ${teamColors[a.team]||'#94a3b8'} 55%, #fff)`}},a.team),' production ',h('span',{className:'matchup-versus'},'vs'),' opponents against ',h('span',{style:{color:`color-mix(in srgb, ${teamColors[b.team]||'#94a3b8'} 55%, #fff)`}},b.team)),
+      h('h4',null,h('span',{style:{color:`color-mix(in srgb, ${teamColors[a.team]||'#a6a9b0'} 55%, #fff)`}},a.team),' production ',h('span',{className:'matchup-versus'},'vs'),' opponents against ',h('span',{style:{color:`color-mix(in srgb, ${teamColors[b.team]||'#a6a9b0'} 55%, #fff)`}},b.team)),
       h(Evidence,{sample:a,metric,rate,label:a.team+' production'}),
       h(Evidence,{sample:{...b,own:null,series:against,roleCoverage:b.againstRoleCoverage},metric,rate,label:'Opponents vs '+b.team}),
       !a.games||!b.games?h('div',{className:'matchup-unavailable',role:'status'},`Comparison unavailable: ${!a.games?a.team:b.team} has no completed games in this scope. Broader history is not substituted.`):h(React.Fragment,null,

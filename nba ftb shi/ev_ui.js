@@ -196,7 +196,7 @@
         h('p',{className:'ev-note'},'Highest estimated conditional EV first. Estimates assume participation and ordinary full-game settlement. Unsupported tail lines, insufficient current-team samples, and projected role changes are withheld. Future-game availability remains provisional. Prior-season transfer and live injury effects remain unvalidated. Large differences from bookmaker prices can reflect model error; no profitable advantage is established.'),
         !rows.length&&h('div',{className:'analyst-notice',role:'status'},emptyMessage()),
         h('div',{className:'ev-table-wrap'},h('table',{className:'ev-table'},h('thead',null,h('tr',null,['Player / bet','FanDuel','Model win / push','Break-even¹','Conditional EV','Evidence / availability'].map(s=>h('th',{key:s,scope:'col'},s)))),
-          h('tbody',null,rows.map(r=>h('tr',{key:r.quote.key,style:{'--team-color':teamColors[r.quote.team]||'#64748b'}},
+          h('tbody',null,rows.map(r=>h('tr',{key:r.quote.key,style:{'--team-color':teamColors[r.quote.team]||'#8f939b'}},
             h('th',{scope:'row'},h('strong',{className:'player-name'},r.quote.player),h('small',null,r.quote.team+' · '+label(r.quote)),h('a',{href:r.quote.source,target:'_blank',rel:'noreferrer'},'FanDuel market')),
             h('td',null,(r.quote.american>0?'+':'')+r.quote.american,h('small',null,formatTime(r.quote.capturedAt))),h('td',null,pct(r.probabilities.win),h('small',null,'Push '+pct(r.probabilities.push)),h('small',null,'Decisive win '+pct(r.conditionalWin))),h('td',null,pct(r.breakEven)),
             h('td',{className:r.ev>0?'ev-positive':'ev-negative'},signed(r.ev),h('small',null,'per $1 of action')),

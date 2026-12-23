@@ -3,19 +3,19 @@
 (function(){
   'use strict';
   const h=React.createElement,{useState,useEffect,useMemo}=React;
-  const panel={background:'#0d1120',border:'1px solid #161f35',borderRadius:11,padding:14,marginBottom:12};
-  const muted={color:'#94a3b8',fontSize:12,lineHeight:1.5,fontFamily:'Barlow,sans-serif'};
-  const good='#4ade80',bad='#f87171';
+  const panel={background:'#1b1d21',border:'1px solid #2c2f35',borderRadius:11,padding:14,marginBottom:12};
+  const muted={color:'#a6a9b0',fontSize:13,lineHeight:1.5,fontFamily:'Barlow,sans-serif'};
+  const good='#45c486',bad='#ff7d6b';
   const pct=v=>Number.isFinite(v)?`${(v*100).toFixed(1)}%`:'—';
   const num=(v,d=2)=>Number.isFinite(v)?v.toFixed(d):'—';
   const signed=(v,d=2)=>Number.isFinite(v)?`${v>=0?'+':''}${v.toFixed(d)}`:'—';
   const amToDec=a=>{a=Number(a);if(!Number.isFinite(a)||a===0||(a>-100&&a<100))return NaN;return a>0?1+a/100:1+100/-a;};
   const decToAm=d=>!Number.isFinite(d)||d<=1?NaN:d>=2?(d-1)*100:-100/(d-1);
   const amText=a=>Number.isFinite(a)?(a>0?`+${a.toFixed(0)}`:a.toFixed(0)):'—';
-  const input=(value,onChange,props={})=>h('input',{value,onChange:e=>onChange(e.target.value),style:{width:props.width||90,background:'#0f1320',color:'#e2e8f0',border:'1px solid #26334b',borderRadius:6,padding:'5px 7px'},...props});
-  const btn=(label,onClick,props={})=>h('button',{type:'button',onClick,style:{background:'#1d4ed8',color:'#fff',border:0,borderRadius:7,padding:'5px 11px',marginRight:6},...props},label);
+  const input=(value,onChange,props={})=>h('input',{value,onChange:e=>onChange(e.target.value),style:{width:props.width||90,background:'#1b1d21',color:'#f4f2ee',border:'1px solid #3a3e45',borderRadius:6,padding:'5px 7px'},...props});
+  const btn=(label,onClick,props={})=>h('button',{type:'button',onClick,style:{background:'#ffc629',color:'#1a1512',border:0,borderRadius:7,padding:'5px 11px',marginRight:6},...props},label);
   const note=t=>h('p',{style:muted},t);
-  const row=(label,value,color)=>h('div',{style:{display:'flex',justifyContent:'space-between',gap:12,padding:'4px 0',borderBottom:'1px solid #161f35'}},h('span',{style:{color:'#94a3b8'}},label),h('strong',{style:{color:color||'#e2e8f0'}},value));
+  const row=(label,value,color)=>h('div',{style:{display:'flex',justifyContent:'space-between',gap:12,padding:'4px 0',borderBottom:'1px solid #2c2f35'}},h('span',{style:{color:'#a6a9b0'}},label),h('strong',{style:{color:color||'#f4f2ee'}},value));
   function useJson(url){
     const [s,setS]=useState({loading:true});
     useEffect(()=>{if(!url){setS({loading:false});return;}let live=true;setS({loading:true});
@@ -49,9 +49,9 @@
       note('Plain odds math. Leg chances you type are your own estimates; the combined numbers assume the legs are independent, which same-game legs often are not. Nothing here is a pick or a proven edge.'),
       h('section',{style:panel},h('h3',null,'Parlay or single'),
         legs.map((l,i)=>h('div',{key:i,style:{display:'flex',gap:8,alignItems:'center',margin:'6px 0',flexWrap:'wrap'}},
-          h('span',{style:{width:48,color:'#94a3b8'}},`Leg ${i+1}`),input(l,v=>setLeg(i,v),{'aria-label':`Leg ${i+1} American odds`}),
+          h('span',{style:{width:48,color:'#a6a9b0'}},`Leg ${i+1}`),input(l,v=>setLeg(i,v),{'aria-label':`Leg ${i+1} American odds`}),
           h('span',{style:muted},`implied ${pct(1/amToDec(l))}`),input(chances[i]||'',v=>setCh(i,v),{placeholder:'your %',width:70,'aria-label':`Leg ${i+1} your chance`}),
-          legs.length>1&&btn('Remove',()=>{setLegs(legs.filter((_,j)=>j!==i));setChances(chances.filter((_,j)=>j!==i));},{style:{background:'#26334b',color:'#e2e8f0',border:0,borderRadius:7,padding:'4px 9px'}}))),
+          legs.length>1&&btn('Remove',()=>{setLegs(legs.filter((_,j)=>j!==i));setChances(chances.filter((_,j)=>j!==i));},{style:{background:'#3a3e45',color:'#f4f2ee',border:0,borderRadius:7,padding:'4px 9px'}}))),
         h('div',{style:{margin:'8px 0'}},btn('Add leg',()=>{setLegs([...legs,'-110']);setChances([...chances,'']);}),h('label',{style:{marginLeft:10}},'Stake $ ',input(stake,setStake,{width:70}))),
         row('Combined odds',valid?`${amText(decToAm(combined))} (decimal ${num(combined,3)})`:'Enter American odds like -110 or +150'),
         row('Payout / profit',valid&&Number.isFinite(st)?`$${num(payout)} / $${num(payout-st)}`:'—'),
@@ -96,7 +96,7 @@
                 h('td',null,h('button',{type:'button',onClick:()=>setOpen(open===l.list?null:l.list)},open===l.list?'Hide':'Picks'))),
               open===l.list&&h('tr',null,h('td',{colSpan:4},h('table',null,h('tbody',null,l.picks.map((p,i)=>h('tr',{key:i},
                 h('td',null,`${p.player}${p.excluded?' ⚠ excluded':''}`),h('td',null,`${p.market} ${p.side==='under'?'u':'o'}${p.line}`),h('td',null,amText(p.american)),
-                h('td',null,p.actual??'—'),h('td',{style:{color:p.result==='win'?good:p.result==='loss'?bad:'#94a3b8'}},p.result))))))))))))),
+                h('td',null,p.actual??'—'),h('td',{style:{color:p.result==='win'?good:p.result==='loss'?bad:'#a6a9b0'}},p.result))))))))))))),
         h('section',{style:panel},h('h3',null,'Your tickets'),
           d.tickets.length?d.tickets.map(t=>h('div',{key:t.id,style:{marginBottom:12}},
             h('p',null,h('strong',null,`${t.book} · $${t.stake} to pay $${t.displayedPayout}`),' · ',
@@ -111,9 +111,9 @@
   /* ---------- Players ---------- */
   function Card({p,team}){
     const o=p.opening,t=team.firstPossession;
-    const tile=(label,value)=>h('div',{style:{background:'#0f1320',border:'1px solid #26334b',borderRadius:9,padding:'8px 10px',minWidth:140}},h('div',{style:muted},label),h('strong',{style:{fontSize:18}},value));
+    const tile=(label,value)=>h('div',{style:{background:'#1b1d21',border:'1px solid #3a3e45',borderRadius:9,padding:'8px 10px',minWidth:140}},h('div',{style:muted},label),h('strong',{style:{fontSize:18}},value));
     return h('div',{style:{padding:'10px 0'}},
-      p.injury&&h('p',{style:{color:'#fbbf24',margin:'0 0 8px'}},`${p.injury.status}: ${p.injury.note||''}`),
+      p.injury&&h('p',{style:{color:'#ffc629',margin:'0 0 8px'}},`${p.injury.status}: ${p.injury.note||''}`),
       h('div',{style:{display:'flex',gap:8,flexWrap:'wrap'}},
         tile('L10 minutes (average)',`${num(p.l10Minutes,1)} · ${p.l10Starts}/${p.l10Games} starts`),
         tile('L10 PTS / REB / AST',`${num(p.l10.pts,1)} / ${num(p.l10.reb,1)} / ${num(p.l10.ast,1)}`),
@@ -139,9 +139,9 @@
       c.error&&note(c.error),
       d&&h(React.Fragment,null,d.notes.map((t,i)=>h('p',{key:i,style:muted},t)),note(`Data through ${d.seasonThrough}, current-team games only. Built ${d.builtAt.slice(0,16).replace('T',' ')}Z.`),
         game&&game.teams.map(team=>h('section',{key:team.team,style:panel},h('h3',null,`${team.team} vs ${team.opponent}`),
-          team.players.map(p=>h('div',{key:p.playerId,style:{borderBottom:'1px solid #161f35'}},
-            h('button',{type:'button',onClick:()=>setOpen(open===p.playerId?null:p.playerId),style:{width:'100%',textAlign:'left',background:'transparent',border:0,color:'#e2e8f0',padding:'8px 0',display:'flex',justifyContent:'space-between',gap:8}},
-              h('span',null,h('strong',null,p.player),` ${p.position||''}`,p.injury?h('span',{style:{color:'#fbbf24'}},` · ${p.injury.status}`):''),
+          team.players.map(p=>h('div',{key:p.playerId,style:{borderBottom:'1px solid #2c2f35'}},
+            h('button',{type:'button',onClick:()=>setOpen(open===p.playerId?null:p.playerId),style:{width:'100%',textAlign:'left',background:'transparent',border:0,color:'#f4f2ee',padding:'8px 0',display:'flex',justifyContent:'space-between',gap:8}},
+              h('span',null,h('strong',null,p.player),` ${p.position||''}`,p.injury?h('span',{style:{color:'#ffc629'}},` · ${p.injury.status}`):''),
               h('span',{style:muted},`${num(p.l10Minutes,1)} min · ${num(p.l10.pts,1)}/${num(p.l10.reb,1)}/${num(p.l10.ast,1)}`)),
             open===p.playerId&&h(Card,{p,team})))))));
   }

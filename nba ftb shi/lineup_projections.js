@@ -15,7 +15,7 @@
         h('button',{type:'button',onClick:onRefresh,disabled:busy},busy?'Checking lineups…':'Refresh lineups'),
         h('small',{className:'lineup-check'},`Last check: ${time(lineups.checkedAt)} · checks every 5 minutes while this view is open`),
         !teams.length&&h('p',null,'Choose an upcoming game date with scheduled fixtures.'),
-        h('div',{className:'lineup-team-grid'},teams.map(({team,fixture,view})=>h('section',{key:fixture.id+'|'+team,className:'lineup-team',style:{'--team-color':teamColors[team]||'#64748b'}},
+        h('div',{className:'lineup-team-grid'},teams.map(({team,fixture,view})=>h('section',{key:fixture.id+'|'+team,className:'lineup-team',style:{'--team-color':teamColors[team]||'#8f939b'}},
           h('h3',null,team,h('small',null,` vs ${fixture.home===team?fixture.away:fixture.home}`)),
           h('strong',{className:'lineup-kind '+view.kind},view.label),
           view.players.length?h('ol',null,view.players.map(p=>h('li',{key:p.id},h('span',{className:'lineup-position'},p.position),h('span',null,p.name,p.availability==='QUESTIONABLE'?' · Questionable':'',p.depthRank>1?h('small',null,`Depth chart #${p.depthRank} · next listed available player`):null)))):h('p',null,view.reason||'A complete current five is unavailable.'),
