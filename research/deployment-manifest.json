@@ -1,0 +1,410 @@
+{
+  "publishedDate": "2026-12-23",
+  "publishedAt": "2026-12-23T07:16:05.596671+00:00",
+  "collection": {
+    "timezone": "America/Chicago",
+    "window": "08:00-11:00",
+    "intervalMinutes": 30,
+    "targetDate": "2026-10-20",
+    "targetComplete": true,
+    "pending": [],
+    "unresolvedScheduleDates": [],
+    "databaseUrl": "https://github.com/lopoke89-ops/ftb-updated-model/releases/download/nba-gamebooks-2026-27-2026-10/gamebooks-96d25c111008e8c381e5f0c260ad242b3558060bf9507ee23b8cbbefe0ef0232.sqlite",
+    "databaseChecks": {
+      "integrity_check": "ok",
+      "foreign_key_issues": [],
+      "games": 3,
+      "documents": 3,
+      "player_rows": 84,
+      "played_rows": 68,
+      "unresolved_played_identities": 0,
+      "fts_documents": 3
+    },
+    "archive": "Original PDFs retained as hash-named GitHub release assets",
+    "lastAttempt": "2026-10-21T14:49:49.181908+00:00"
+  },
+  "archiveThrough": "2026-06-13",
+  "archiveGames": 1322,
+  "firstScores": 2644,
+  "firstFreeThrows": 249,
+  "phaseCounts": {
+    "regular-season": 1230,
+    "playoffs": 85,
+    "play-in": 6,
+    "nba-cup-final": 1
+  },
+  "currentSeasonGames": 3,
+  "canonicalWorkbookHash": "b692daf47ce45a416a9d0cb8225f93047b9a6a553f8eb8fd93f1980ec7974420",
+  "modelCodeHash": "0802a57953dd0e670937089143813ab3ea2af7fd7c03e29d14a592d2c532c120",
+  "openingContentHash": "fa88e08ca1046e9672ab87ae5f30d8816fd30d35ae79d3824c740df1b973dc8c",
+  "files": {
+    ".nojekyll": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "analyst.js": {
+      "sha256": "0802a57953dd0e670937089143813ab3ea2af7fd7c03e29d14a592d2c532c120",
+      "bytes": 14407
+    },
+    "analyst_data.js": {
+      "sha256": "f48b1acbb47d04a56ae1fd336160180fa1ea0e9d6e00365823b72f8dc81feb11",
+      "bytes": 31653041
+    },
+    "analyst_evaluation.js": {
+      "sha256": "f5655f5b520264a01efb8c9e266f74328546375dee2e06bbc602ee8c2d60e079",
+      "bytes": 6839
+    },
+    "analyst_ui.js": {
+      "sha256": "487e9e85e54200166afbbce029eae1bf34cc3c92ab8f75e5781a796c1b8f666b",
+      "bytes": 72507
+    },
+    "data/ev-additional-forward-protocol.json": {
+      "sha256": "88861b98050db6311ce07198b89fafecb8186fbffacc67ac4ef0f2c3cbe6f6c8",
+      "bytes": 1001
+    },
+    "data/ev-additional-model.json": {
+      "sha256": "025e61db51ee43bdc3290e873280e409e61a28061b48a992020f3df46434d2ba",
+      "bytes": 20541
+    },
+    "data/ev-additional-protocol.json": {
+      "sha256": "a2062971dd75a1ddf9e9b34f8b755d25c6ce1b3876a2d400175afd6898579e07",
+      "bytes": 2724
+    },
+    "data/ev-additional-rules.json": {
+      "sha256": "19197b5069559f0422105786b9d159057821f9c2e28190850c67453c84ac012d",
+      "bytes": 465
+    },
+    "data/ev-additional-validation.json": {
+      "sha256": "25f59491a415373f8e53a4085bd0017b1120f2c812a99c51d8b7d0d3adeb4463",
+      "bytes": 18299
+    },
+    "data/ev-first-team-model.json": {
+      "sha256": "3d50c2fd562f2cb90e1e6b0f91d167519a77009c64d5513117937e6549393f0c",
+      "bytes": 10878
+    },
+    "data/ev-forward-protocol.json": {
+      "sha256": "a3ef536c790b9308f483b217345a4855ea23f28a33af5fedfa8b01b4429c96e5",
+      "bytes": 5861
+    },
+    "data/ev-model.json": {
+      "sha256": "7ccecdb215f7779c9b3eb974707afcc2e60fdd71d193e9c0ec2c1cbba6197d14",
+      "bytes": 13829
+    },
+    "data/ev-rules-profile.json": {
+      "sha256": "d3db6ed831f22a38c2759195e4bfcb1b1b0a17ee6643f72ceafdf973b674602d",
+      "bytes": 1256
+    },
+    "data/first-team-ev-forward-protocol.json": {
+      "sha256": "8cf41aa6477e2f9dd803ce5950d751473ecea289182129fc7e13e30106755edb",
+      "bytes": 5029
+    },
+    "data/first-team-ev-protocol.json": {
+      "sha256": "4ce6c73577e0f4fe4cf6ab38369f612d7c90a3f8fdb3839182f138d3407a85d4",
+      "bytes": 3611
+    },
+    "data/first-team-ev-rules.json": {
+      "sha256": "96b789308087bf6bd0deada4c0c524bf76a3c69f225dfae2e77666343a1f80a7",
+      "bytes": 805
+    },
+    "data/history.json": {
+      "sha256": "98ac8deffb3505b884ea6b337adcb5c4f884f3bec8e0945081be07794c2c3dc0",
+      "bytes": 58190575
+    },
+    "data/seasons/2026-27.json": {
+      "sha256": "02b4d8e4367c48f96859c2f83ed8e2dc0c94f28525a996590786a1490f7b286b",
+      "bytes": 199626
+    },
+    "diving-rse.mp3": {
+      "sha256": "1540410925ba9c6450a2aca08622da243aac101d6d43ce62994459a3b7863292",
+      "bytes": 1385191
+    },
+    "ev_additional.js": {
+      "sha256": "0e735e9a566395354fe5163d2627c149a7a7c1d338ad601a8ef7cc256cd308c5",
+      "bytes": 13111
+    },
+    "ev_additional_model.js": {
+      "sha256": "37aea56198c39157289202f70ad73c29bf306bb338899ded64ae824a7c9e208f",
+      "bytes": 20578
+    },
+    "ev_archive.js": {
+      "sha256": "909dc28cb899cd3a4e63f82961b8baaf92dede964b5629a1703cc74ee4ceffde",
+      "bytes": 3254
+    },
+    "ev_context.js": {
+      "sha256": "cf46143831d41b844d23361e03b6ee86c1b2c2f71469ea6652783805eb537835",
+      "bytes": 19297
+    },
+    "ev_first_team.js": {
+      "sha256": "bbd96673c96460cb3a71fb6faeea7598b3fc4df412d6299cad0fdb3fa8ea850e",
+      "bytes": 12479
+    },
+    "ev_first_team_model.js": {
+      "sha256": "8f62d32513e990788c0cdce809568bdf84576bdedb1d22485d109d76ec5b9e4e",
+      "bytes": 10917
+    },
+    "ev_grading.js": {
+      "sha256": "0e36425a30c57eb7598d75955f412eafb2c782bb223a6784ccdbafc8c8ad6429",
+      "bytes": 14717
+    },
+    "ev_model.js": {
+      "sha256": "b51875ff0c19f8459e8a3a00fb79590a6bf34950962823ec005daa2d2e3884d0",
+      "bytes": 13855
+    },
+    "ev_offers.js": {
+      "sha256": "79f0ad15d90c306401cdf032117bca37716abacd4beedc27b635cb7c3072d318",
+      "bytes": 2724
+    },
+    "ev_probability.js": {
+      "sha256": "106c6968bf6e05dfe6b32fffab2425477e5563dca41107d68b2082edd402a43b",
+      "bytes": 13886
+    },
+    "ev_scorecard.js": {
+      "sha256": "4ab3afe0e78291bd70eb2cc5ffb1031324cb1b36deb983bdd6a4c1e38c89196e",
+      "bytes": 5322
+    },
+    "ev_service.js": {
+      "sha256": "dafb89a55dc8f8ea2a2784f92de48b12868b6280d84f4a0172008c267343a083",
+      "bytes": 6141
+    },
+    "ev_ui.js": {
+      "sha256": "54ecd500b782158188848b9c553903fb2440733cf8e591aefd25aacc068f1370",
+      "bytes": 48367
+    },
+    "ftb-scout.html": {
+      "sha256": "512651f99eeb229275f0e54b7dd857a8b4316928f94e30ff8ae54a5da5a22c19",
+      "bytes": 2528083
+    },
+    "game-sim/builder.js": {
+      "sha256": "f39017f66e0feb542bfb7327daf2a12260a6473b39515c703fe6ca239319285a",
+      "bytes": 7325
+    },
+    "game-sim/engine_bundle.json": {
+      "sha256": "a43e4f8779db77bd07d1c416b82c2110b47c4757b3b381c39e741bec022aaf6e",
+      "bytes": 27555
+    },
+    "game-sim/EXPORT.json": {
+      "sha256": "278574ce65850789b17d7a7424a64ed34a2f983575b4d5d577a1a902fa3ddb1b",
+      "bytes": 781
+    },
+    "game-sim/games/2026-12-08-401937079-s7.json": {
+      "sha256": "8f2d9396bae544f2012cfeb202f677de7800f39cb36ecc7fd93f5a7f7176b480",
+      "bytes": 49177
+    },
+    "game-sim/games/index.json": {
+      "sha256": "60b5613b73d5a21f57fab9b2232490cc7adc45595297444b499f86d74fd1629f",
+      "bytes": 32
+    },
+    "game-sim/index.html": {
+      "sha256": "9490dd8b9d663586ee448c50c8a2253cbe3c7126f74a1c8012132140af8a7c10",
+      "bytes": 9075
+    },
+    "game-sim/teams.json": {
+      "sha256": "6b04cfe10512488dcd6d8310cd99943c709214680e92da6f110b62c3dbdc4889",
+      "bytes": 540690
+    },
+    "game-sim/viewer.js": {
+      "sha256": "8ddcad9f47d2fb6f523398b9bc7821941b37b5abfb747ec6bedde56343c9d260",
+      "bytes": 39366
+    },
+    "gym-leader-rse.mp3": {
+      "sha256": "4982186edd89bfd10037d69df83c3ee6d9a4e2325406c948bb21d06faf0ce44f",
+      "bytes": 1215930
+    },
+    "index.html": {
+      "sha256": "512651f99eeb229275f0e54b7dd857a8b4316928f94e30ff8ae54a5da5a22c19",
+      "bytes": 2528083
+    },
+    "lineup_projections.js": {
+      "sha256": "5f60deec5d226fef4f32ffced22a3d1a1d5bb050c7931f94bfc295befa0c2034",
+      "bytes": 14523
+    },
+    "lineups.js": {
+      "sha256": "5507b6def5d766412fcc1f0ca9eb62aaadbd4ae348351cd1828990a55c551efa",
+      "bytes": 3429
+    },
+    "matchup.js": {
+      "sha256": "0849428b67f68e0cf5ef021fe8a3f152787955b12b1a3ab975c215e18c1d9c1a",
+      "bytes": 15454
+    },
+    "matchup_ui.js": {
+      "sha256": "32cbf723f18ae889b2a82fc5486589468d8ce9e22951c1fda7c7dd22f050fd5d",
+      "bytes": 17206
+    },
+    "may-brendan-rse.mp3": {
+      "sha256": "b77cdbf1c6de5873c33c89cf527226bf8a4d9e51878ba715a827f68b0f2c7450",
+      "bytes": 1039552
+    },
+    "mt-pyre-peak-rse.mp3": {
+      "sha256": "a45cb60009877eed696aab7b1a4946b4a37c2f4da89d4d2920aa013ebfa7007f",
+      "bytes": 1318743
+    },
+    "my_bets_data.js": {
+      "sha256": "c07e5fef54a5656dd065fedbc772e353ce4699f4dd082036a6a87d9069eeb151",
+      "bytes": 53061
+    },
+    "my_bets_ui.js": {
+      "sha256": "19ed3287089bbbd011129412c54dc7a5de6e2d35cc7ce6ba280eb054c68834c7",
+      "bytes": 5648
+    },
+    "opening_paths.js": {
+      "sha256": "daf68bb616e83e1e07a6a0adb8f9aa5a30d2901abb8af14613ff79e6e43185e5",
+      "bytes": 7053
+    },
+    "opening_paths_data.js": {
+      "sha256": "ceb90e70b37cf5a393a7c64e40ab72869a95d60d670965235d60920338153ab0",
+      "bytes": 8014655
+    },
+    "parlay.js": {
+      "sha256": "6c11a604064a31eb276d3afe9fccbe247b492f9eca5ff4b9cc504ec97315d9a6",
+      "bytes": 24135
+    },
+    "parlay_additional.js": {
+      "sha256": "e8b9821978576f6eec18a1e53340889d331381d8c391aaec09e3cfc1c792d8ba",
+      "bytes": 7882
+    },
+    "parlay_additional_ui.js": {
+      "sha256": "da9e96bdc2b4e15a15d1e6f4da63a13d54fa258408dc8608978258e38e339909",
+      "bytes": 3152
+    },
+    "parlay_data.js": {
+      "sha256": "24f85c2f486780c88c299aff43d54c42a5b30d239b7f02ea44d675934876d674",
+      "bytes": 25607413
+    },
+    "parlay_research.js": {
+      "sha256": "13ec097cb95d07cf8daff92388a8345f4f4cd05b5606cddd65c231384da1aa1e",
+      "bytes": 7855
+    },
+    "parlay_research_config.js": {
+      "sha256": "6568f289849008eb5e46801854d29c650c3907e3f4ca69bf3eed38c4fcda7a79",
+      "bytes": 5656
+    },
+    "parlay_transition.js": {
+      "sha256": "63754e4ce7e1450951cd1b36376ef904cb22b153a2fbd88cb0e1fc7820af7a5b",
+      "bytes": 5109
+    },
+    "parlay_ui.js": {
+      "sha256": "4f62bb21d6e7631d927db628ff20c4d9defa124ff9b6cc09d5c0f65b418846fa",
+      "bytes": 36512
+    },
+    "play_by_play_manifest.js": {
+      "sha256": "d3b8ac443fa95240d2b5b916fd01e05dd4295278b5c9d7aa1652ff1b22315fcd",
+      "bytes": 4951620
+    },
+    "prop_sheet.js": {
+      "sha256": "d8a69983054806bf2d4647bb2dcd830c98860122b36319d0415964d3495bf374",
+      "bytes": 9334
+    },
+    "readiness_evaluation.js": {
+      "sha256": "67248c349949a1f9a560b5d4e04b69ce45563536d2f66f17223a92c9d3b1deda",
+      "bytes": 39268
+    },
+    "readiness_policy.js": {
+      "sha256": "f81b819fd36aec3e56f979b68da64461a6acff115a84685708e6abc8bc2a95fc",
+      "bytes": 463
+    },
+    "research_tools_ui.js": {
+      "sha256": "f26c17bfcfac9b2be2592d40ff620f095b6a43fb1a5451c98f413813f804ae93",
+      "bytes": 14978
+    },
+    "roundball-rock-8bit.mp3": {
+      "sha256": "9a9102287a53c21e5f59bf6893a1134113b21689406611f34ea3c947450e2783",
+      "bytes": 1236009
+    },
+    "scout-theme.css": {
+      "sha256": "274de60d6d6649f7f79606894e2bdcc5fc05121934d5099c2082f9e32c954dfc",
+      "bytes": 28980
+    },
+    "scout_music.js": {
+      "sha256": "5628b11dce85b1b2250cf73381e5cb2cdce57897b0397fb7d31fb044bce30423",
+      "bytes": 5999
+    },
+    "scouting_history.js": {
+      "sha256": "11a4a7a357de440992aa080a831e3c791289727a2cc272ea05653be418cf6736",
+      "bytes": 14491
+    },
+    "slips_data.js": {
+      "sha256": "d3e5687f0468d2508a145968bdfdd9ef688e2df8c53afc596076a6782a8616be",
+      "bytes": 88516
+    },
+    "slips_ui.js": {
+      "sha256": "28e0a9c337296abd96c934c7e62d3ff8de2886fb5639ffeaf142fdccba26a2cd",
+      "bytes": 5788
+    },
+    "surfing-rse.mp3": {
+      "sha256": "f695637d434195a1487417405f7ba5fa98920111da77c8186bf6e179a0abb830",
+      "bytes": 1142776
+    },
+    "vendor/fonts/barlow-300-normal.ttf": {
+      "sha256": "639ac4d54919fd167b6ab52cb5daec616b5c7f60ae0a1cbad4e81936d13d3b24",
+      "bytes": 81740
+    },
+    "vendor/fonts/barlow-400-normal.ttf": {
+      "sha256": "a35caa4687f434d66453c1fe423d7074cfa9fd7ab80c19b0780f3862887d2fc9",
+      "bytes": 82624
+    },
+    "vendor/fonts/barlow-500-normal.ttf": {
+      "sha256": "91c841fdfa8e7b94ffedbb983a363947ba6ed720f3bbf0c71d48b618053655bc",
+      "bytes": 81924
+    },
+    "vendor/fonts/barlow-condensed-300-normal.ttf": {
+      "sha256": "1e384bc40b3d8bd2d6d985b7fe38648c5f58681aaa2fddf402c4749bbd8bf02d",
+      "bytes": 80388
+    },
+    "vendor/fonts/barlow-condensed-400-italic.ttf": {
+      "sha256": "75308732678e826c37eabbadc7befc6fc96a3901240388596d730689fe727919",
+      "bytes": 86736
+    },
+    "vendor/fonts/barlow-condensed-400-normal.ttf": {
+      "sha256": "c82d65280835cb3cd1b499863cf68cae8c6193c45ffae9495d28d01f749a9ae2",
+      "bytes": 80968
+    },
+    "vendor/fonts/barlow-condensed-600-normal.ttf": {
+      "sha256": "0d85af813fc3ed87db0c6265515689b2eef5cbaf7aab17922528dfc95a2cd73f",
+      "bytes": 86636
+    },
+    "vendor/fonts/barlow-condensed-700-normal.ttf": {
+      "sha256": "7dde307fa887fc65ff5830cfada77a7decc5dae8d3c816c9d39ba3f1af1c4ed7",
+      "bytes": 87120
+    },
+    "vendor/fonts/barlow-condensed-800-normal.ttf": {
+      "sha256": "73bc9e17231e9073780d3c81574c7253cecd5645c93544df1a935054b39a364f",
+      "bytes": 87556
+    },
+    "vendor/fonts/barlow-condensed-900-normal.ttf": {
+      "sha256": "0ec6b3cca2df54f108f8dc239597e0eab386343a230afad8a0f445c7d21c3e77",
+      "bytes": 88228
+    },
+    "vendor/fonts/barlow-OFL.txt": {
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    "vendor/fonts/barlowcondensed-OFL.txt": {
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    "vendor/fonts/fonts.css": {
+      "sha256": "4faecb5cc242f69982817b93537b5e3b78186de615272b53a82b9c35979dd418",
+      "bytes": 1858
+    },
+    "vendor/fonts/manifest.json": {
+      "sha256": "108916fe22a5ae071da29080c2d1a32ec46303f872661f6203fe6d463c5c6b2b",
+      "bytes": 2812
+    },
+    "vendor/manifest.json": {
+      "sha256": "7a9372322642554b913475aed566ff62732801c8b9df51e1308f1ee61ecb7b7f",
+      "bytes": 619
+    },
+    "vendor/react-dom.production.min.js": {
+      "sha256": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d",
+      "bytes": 131835
+    },
+    "vendor/React-LICENSE.txt": {
+      "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+      "bytes": 1086
+    },
+    "vendor/react.production.min.js": {
+      "sha256": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd",
+      "bytes": 10751
+    }
+  }
+}
