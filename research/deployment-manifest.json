@@ -1,6 +1,6 @@
 {
   "publishedDate": "2026-12-23",
-  "publishedAt": "2026-12-23T07:16:05.596671+00:00",
+  "publishedAt": "2026-12-23T07:20:11.854078+00:00",
   "collection": {
     "timezone": "America/Chicago",
     "window": "08:00-11:00",
@@ -55,8 +55,8 @@
       "bytes": 6839
     },
     "analyst_ui.js": {
-      "sha256": "487e9e85e54200166afbbce029eae1bf34cc3c92ab8f75e5781a796c1b8f666b",
-      "bytes": 72507
+      "sha256": "99b0c911206c32560ed80d9f25405cbfe067049d768b585ec2dd313c86f64fe9",
+      "bytes": 72542
     },
     "data/ev-additional-forward-protocol.json": {
       "sha256": "88861b98050db6311ce07198b89fafecb8186fbffacc67ac4ef0f2c3cbe6f6c8",
@@ -111,7 +111,7 @@
       "bytes": 58190575
     },
     "data/seasons/2026-27.json": {
-      "sha256": "02b4d8e4367c48f96859c2f83ed8e2dc0c94f28525a996590786a1490f7b286b",
+      "sha256": "ef779dcd0d4667b62ee0dc624afdef47eb379610441ec160ff4a2abedd4126f9",
       "bytes": 199626
     },
     "diving-rse.mp3": {
@@ -171,7 +171,7 @@
       "bytes": 48367
     },
     "ftb-scout.html": {
-      "sha256": "512651f99eeb229275f0e54b7dd857a8b4316928f94e30ff8ae54a5da5a22c19",
+      "sha256": "df631ed257e6c7cf4905f50877e2ad053e3f6416a2af4f49b7a8b6890375d5b5",
       "bytes": 2528083
     },
     "game-sim/builder.js": {
@@ -211,7 +211,7 @@
       "bytes": 1215930
     },
     "index.html": {
-      "sha256": "512651f99eeb229275f0e54b7dd857a8b4316928f94e30ff8ae54a5da5a22c19",
+      "sha256": "df631ed257e6c7cf4905f50877e2ad053e3f6416a2af4f49b7a8b6890375d5b5",
       "bytes": 2528083
     },
     "lineup_projections.js": {
